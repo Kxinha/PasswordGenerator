@@ -1,14 +1,14 @@
-## Gerador de senhas Powershell
+## PowerShell Password Generator
 
-Esse script usa a classe RNGCryptoServiceProvider, é atualmente descontinuada, mas serve ainda para gerar senhas incrivelmente poderosas.
-Ele gera uma senha no padrão 120+bits de entropia, ou seja, é praticamente impossível quebrar essa senha com ataques de força bruta.
+> **Archived:** kept for reference, no longer maintained.
 
-### Compatibilidade e Conformidade
+Generates passwords with 120+ bits of entropy, which makes brute-force attacks impractical. It uses the `RNGCryptoServiceProvider` class, which is deprecated but still cryptographically secure.
 
-- Scripts escritos em PowerShell 5.1.
+### Compatibility
 
-### Conversão Segura para Executáveis
+- Written in PowerShell 5.1
 
-- Convertíveis em `.exe` sem alertas de vírus ou necessidade de certificados.
-- Ferramenta recomendada: [ps2exe](https://github.com/MScholtes/PS2EXE).
-- .exe já se encontra neste git.
+### Executable
+
+- Can be converted to `.exe` with [ps2exe](https://github.com/MScholtes/PS2EXE).
+- A prebuilt `.exe` is included in this repository.
